@@ -1,5 +1,8 @@
 # 목차
-
+* [1 기능 소개](https://github.com/seojeong9/SRS_test1/wiki/IS_-%ED%86%B5%ED%95%A9%EA%B2%80%EC%83%89#1-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C)
+  * [1.1 검색어](https://github.com/seojeong9/SRS_test1/wiki/IS_-%ED%86%B5%ED%95%A9%EA%B2%80%EC%83%89#1-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C)
+    * [1.1.1 POI 명칭](https://github.com/seojeong9/SRS_test1/wiki/IS_-%ED%86%B5%ED%95%A9%EA%B2%80%EC%83%89#111-poi-%EB%AA%85%EC%B9%AD)
+    * [1.1.2 주소](https://github.com/seojeong9/SRS_test1/wiki/IS_-%ED%86%B5%ED%95%A9%EA%B2%80%EC%83%89#112-%EC%A3%BC%EC%86%8C)
 
 
 # 1 기능 소개
